@@ -1,0 +1,43 @@
+spring:
+  application:
+    name: cloud_chat
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://101.43.147.48:3306/cloudchat?useSSL=false&serverTimezone=UTC
+    username: root
+    password: Yjt20020304*
+    type: com.alibaba.druid.pool.DruidDataSource
+  data:
+    redis:
+      host: 101.43.147.48
+      password: yjt020304
+      port: 6380
+      database: 2
+
+server:
+  port: 2333
+
+code:
+  type:
+    heart-beat: 10000
+    init-session: 10001
+    create-room: 10002
+    delete-room: 10003
+    join-room: 10004
+    leave-room: 10005
+    get-room-list: 10006
+    get-room-members: 10007
+    send-chat-msg: 10008
+    get-beds: 10009
+    go-to-sleep: 10010
+    wake-up: 10011
+    get-server-members-count: 10012
+
+    error: -1
+#    serverMsg-updatePos: 20000
+    serverMsg-addMember: 20001
+    serverMsg-deleteRoom: 20002
+    serverMsg-deleteMember: 20003
+    serverMsg-updateMemberMsg: 20004
+    serverMsg-goToSleep: 20005
+    serverMsg-wakeUp: 20006
